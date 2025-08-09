@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form - COPA Course</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #000;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+        .photo {
+            float: right;
+            width: 150px;
+            height: 180px;
+            border: 1px solid black;
+            text-align: center;
+            padding: 5px;
+        }
+        .declaration {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2 style="text-align: center;">MERIT Pvt. ITI</h2>
+        <p style="text-align: center;">A-9, USO Road, Shaheed Jit Singh Marg, Qutab Institutional Area, New Delhi - 110067</p>
+        <p style="text-align: center;">Phone: 41325252, 26961182, 26532492, 41610145 | Email: rkd_nr@yahoo.com | Website: www.merit.ac.in</p>
+        
+        <h3>Application Form for <b>COPA Course</b></h3>
+        
+        <div class="photo">Paste Photograph</div>
+        
+        <form>
+            <label>Name: </label> <input type="text" name="name"><br><br>
+            
+            <label>Date of Birth: </label> <input type="date" name="dob">
+            <label>Category: </label>
+            <input type="radio" name="category"> Gen 
+            <input type="radio" name="category"> SC 
+            <input type="radio" name="category"> ST 
+            <input type="radio" name="category"> P/h 
+            <input type="radio" name="category"> OBC <br><br>
+
+            <label>Nationality: </label> <input type="text" name="nationality">
+            <label>Religion: </label> <input type="text" name="religion">
+            <label>Sex: </label> <input type="text" name="sex"><br><br>
+
+            <label>Father's/Guardian Name: </label> <input type="text" name="father"><br><br>
+            <label>Mother's Name: </label> <input type="text" name="mother"><br><br>
+
+            <label>Address: </label> <textarea name="address" rows="3" cols="50"></textarea><br><br>
+            
+            <label>PIN: </label> <input type="text" name="pin"><br><br>
+
+            <label>Aadhar Number: </label> <input type="text" name="aadhar"><br><br>
+
+            <label>Email ID of Student: </label> <input type="email" name="student_email"><br><br>
+            <label>Email ID of Parent/Guardian: </label> <input type="email" name="parent_email"><br><br>
+
+            <label>Telephone: </label> <input type="text" name="telephone">
+            <label>Mobile of Student: </label> <input type="text" name="student_mobile"><br><br>
+            <label>Mobile of Parent/Guardian: </label> <input type="text" name="parent_mobile"><br><br>
+
+            <h3>Educational Qualification:</h3>
+            <table>
+                <tr>
+                    <th>S.No</th>
+                    <th>Qualifications</th>
+                    <th>School/College</th>
+                    <th>Board/University</th>
+                    <th>Subjects</th>
+                    <th>% Marks</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td><input type="text" name="qualification1"></td>
+                    <td><input type="text" name="school1"></td>
+                    <td><input type="text" name="board1"></td>
+                    <td><input type="text" name="subjects1"></td>
+                    <td><input type="text" name="marks1"></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><input type="text" name="qualification2"></td>
+                    <td><input type="text" name="school2"></td>
+                    <td><input type="text" name="board2"></td>
+                    <td><input type="text" name="subjects2"></td>
+                    <td><input type="text" name="marks2"></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><input type="text" name="qualification3"></td>
+                    <td><input type="text" name="school3"></td>
+                    <td><input type="text" name="board3"></td>
+                    <td><input type="text" name="subjects3"></td>
+                    <td><input type="text" name="marks3"></td>
+                </tr>
+            </table>
+
+            <div class="declaration">
+                <p><b>Declaration:</b> I declare that the particulars given in the application form are correct to the best of my knowledge and belief. Certificates and documents furnished by me are genuine. I shall abide by the rules and regulations of the institute. I will maintain good conduct and behavior, and I am liable to face any disciplinary action by the institute.</p>
+            </div>
+
+            <label>Date: </label> <input type="date" name="date"> 
+            <label>Signature: </label> <input type="text" name="signature"><br><br>
+
+            <h3>For office use only:</h3>
+            <label>Course: </label> <input type="text" name="course"><br><br>
+            <label>Roll No: </label> <input type="text" name="roll"><br><br>
+            <label>Fees Paid Rs.: </label> <input type="text" name="fees"><br><br>
+            <label>Vide Receipt No: </label> <input type="text" name="receipt"><br><br>
+            <label>Types of Fee Structure: </label> <input type="text" name="fee_structure"><br><br>
+
+            <label>Principal: </label> <input type="text" name="principal"><br><br>
+            <label>Course Coordinator: </label> <input type="text" name="coordinator"><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
